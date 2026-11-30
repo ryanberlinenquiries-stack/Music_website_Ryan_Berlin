@@ -55,7 +55,10 @@ jobs:
           EXCLUDES=(
             --exclude ".git/*"
             --exclude ".github/*"
-            --exclude "terraform/*"
+            --exclude "infra/*"
+            --exclude ".devbox/*"
+            --exclude "devbox.json"
+            --exclude "devbox.lock"
             --exclude "Attachments-Re_ things/*"
             --exclude "README.md"
             --exclude ".gitignore"
