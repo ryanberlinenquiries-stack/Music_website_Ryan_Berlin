@@ -11,4 +11,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://ryanberlinenquiries-stack.github.io/Music_website_Ryan_Berlin/sitemap.xml
+Sitemap: __SITE_URL__/sitemap.xml
