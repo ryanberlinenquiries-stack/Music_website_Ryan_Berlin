@@ -15,9 +15,9 @@ Reclusive raconteur. Hard yet soft, light yet heavy; routinely disenchanted, yet
 - EP (2018) — tracks: Alone, Flying Fish, Sea Saw, Loafing. Free to stream and download: https://ryanberlin.bandcamp.com/album/ep
 
 ## Links
-- Website: https://ryanberlinenquiries-stack.github.io/Music_website_Ryan_Berlin/
+- Website: __SITE_URL__/
 - Spotify: https://open.spotify.com/artist/4xtf4ZLDRmkbc3pbnIAwxF
 - Bandcamp: https://ryanberlin.bandcamp.com
 - Apple Music: https://music.apple.com/au/artist/ryan-berlin/1454084857
 - YouTube Music: https://music.youtube.com/channel/UCLxb1-HXFgQHOTOJx4R8zSQ
-- Booking & enquiries: https://ryanberlinenquiries-stack.github.io/Music_website_Ryan_Berlin/#enquire
+- Booking & enquiries: __SITE_URL__/#enquire

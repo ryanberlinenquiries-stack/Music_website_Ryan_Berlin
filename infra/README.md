@@ -27,8 +27,10 @@ It creates or updates:
 - the `AWS_S3_BUCKET`, `AWS_CLOUDFRONT_DISTRIBUTION_ID`, `SITE_URL` and (if given) `AMPLITUDE_API_KEY` variables in the repo's Actions settings
 
 At deploy time, `SITE_URL` replaces the `__SITE_URL__` placeholder in `index.html`,
-`sitemap.xml`, `robots.txt` and `llms.txt`. Once there's a custom domain, re-run
-with `SITE_URL=https://…` to point it there.
+`sitemap.xml`, `robots.txt` and `llms.txt`. For a custom domain, setting
+`SITE_URL` is only the last step: the distribution also needs an ACM
+certificate and alternate domain names, and DNS needs pointing at it. See the
+TODO in the [root README](../README.md#todo).
 
 ## Rotate the deploy key
 
